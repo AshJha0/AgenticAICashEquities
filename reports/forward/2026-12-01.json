@@ -1,0 +1,46 @@
+{
+  "label": "paper, synthetic or free daily data, not trading",
+  "book": "forward",
+  "date": "2026-12-01",
+  "status": "OK",
+  "halt": null,
+  "approval_id": null,
+  "staging_id": null,
+  "snapshot": {
+    "date": "2026-12-01",
+    "equity": 9915534.336879782,
+    "cash": 10077622.11107978,
+    "long_mv": 4527334.937,
+    "short_mv": -4689422.7112,
+    "gross_exposure": 0.9295270769139736,
+    "net_exposure": -0.016346852191024292,
+    "traded_notional": 0.0,
+    "turnover": 0.0,
+    "costs": 0.0,
+    "borrow": 358.8761229623015,
+    "financing": 1007.6973289873755,
+    "mark_pnl": -57660.29760000004,
+    "dividends": 0.0,
+    "rf": 0.0001,
+    "daily_return": -0.005716842766276153,
+    "n_positions": 20,
+    "open_orders": 0,
+    "attribution": {
+      "signal": -57660.29760000004,
+      "drift": 0.0,
+      "financing": 1007.6973289873755,
+      "borrow": -358.8761229623015,
+      "costs": -0.0,
+      "dividends": 0.0
+    },
+    "early_close": false,
+    "halted": false
+  },
+  "reconciliation": {
+    "ok": true,
+    "breaks": [],
+    "drift_tolerance": 0.005
+  },
+  "fills": [],
+  "exceptions": []
+}
