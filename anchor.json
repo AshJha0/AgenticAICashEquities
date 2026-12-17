@@ -1,23 +1,23 @@
 {
   "chains": {
     "audit": {
-      "head": "42df2d22ea01e9256320dce986fc0a08e40fdaeeb6bb8e3e408ac522c4ef0db7",
-      "rows": 19
+      "head": "da4c3698137e522966bdc1bc46b830fe5eb0403dca0c180d5078769c9fad24b4",
+      "rows": 30
     },
     "paper:forward:days": {
-      "head": "df556ee5750fc2f004f3219cf77ecc2bb22ba054380b5a551fc2e62e21c3228a",
-      "rows": 16
+      "head": "e13998b18ef62314155b0375395ee128b94be1d5f0c16505ee6c594109c38fb6",
+      "rows": 24
     },
     "paper:forward:ledger": {
-      "head": "038a2a74450d39e2256a1e0235d269c36e28441a30bca24cad76f4117afd78fa",
-      "rows": 83
+      "head": "7c6826902175d367de38df8604feea26be52ba4001f01fbd4f0f8d750ee2223e",
+      "rows": 153
     },
     "paper:forward:log": {
-      "head": "7f7831b29913afd70f039ffac3fe030f0dcdb3a0be817710dda73a4552193d65",
-      "rows": 16
+      "head": "6f810a89bc6fb3cc96bf2a3e8260465971790d16e32e0d0cb4669dcc6edbae41",
+      "rows": 24
     }
   },
-  "created_at": "2026-12-05T02:59:13.015838Z",
+  "created_at": "2026-12-17T01:52:20.050110Z",
   "dev_key": true,
   "key_id": "efc0acdbba67",
   "schema": "ceap-chain-anchor/1"

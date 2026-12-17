@@ -1,0 +1,254 @@
+{
+  "label": "paper, synthetic or free daily data, not trading",
+  "book": "forward",
+  "date": "2026-12-15",
+  "status": "OK",
+  "halt": null,
+  "approval_id": null,
+  "staging_id": null,
+  "snapshot": {
+    "date": "2026-12-15",
+    "equity": 9952248.250620574,
+    "cash": 9935580.223820575,
+    "long_mv": 4942813.5813,
+    "short_mv": -4926145.5545,
+    "gross_exposure": 0.9916311256790263,
+    "net_exposure": 0.0016748001436721368,
+    "traded_notional": 3473160.6889,
+    "turnover": 0.34913060180650934,
+    "costs": 3119.6082262240534,
+    "borrow": 357.51339250595237,
+    "financing": 1008.3479642975009,
+    "mark_pnl": 6689.922300000003,
+    "dividends": 0.0,
+    "rf": 0.0001,
+    "daily_return": 0.0004243201794984497,
+    "n_positions": 20,
+    "open_orders": 0,
+    "attribution": {
+      "signal": 18779.470900000062,
+      "drift": -12089.54860000006,
+      "financing": 1008.3479642975009,
+      "borrow": -357.51339250595237,
+      "costs": -3119.6082262240534,
+      "dividends": 0.0
+    },
+    "early_close": false,
+    "halted": false
+  },
+  "reconciliation": {
+    "ok": true,
+    "breaks": [],
+    "drift_tolerance": 0.005
+  },
+  "fills": [
+    {
+      "symbol": "ADBE",
+      "quantity": -3064.0,
+      "price": 8.3517,
+      "cost": 5.018725558806265,
+      "order_id": "PAPER-STG-d3dfccbd52-001",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "AFRM",
+      "quantity": 2879.0,
+      "price": 29.1096,
+      "cost": 118.47183366505388,
+      "order_id": "PAPER-STG-d3dfccbd52-002",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "AMZN",
+      "quantity": -98.0,
+      "price": 178.6759,
+      "cost": 1.7974494916694377,
+      "order_id": "PAPER-STG-d3dfccbd52-003",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "AVGO",
+      "quantity": 8.0,
+      "price": 2081.498,
+      "cost": 1.7294894784781873,
+      "order_id": "PAPER-STG-d3dfccbd52-004",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "CRM",
+      "quantity": -1576.0,
+      "price": 300.1792,
+      "cost": 140.4893102398019,
+      "order_id": "PAPER-STG-d3dfccbd52-005",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "DAL",
+      "quantity": 940.0,
+      "price": 530.6531,
+      "cost": 360.04387057872935,
+      "order_id": "PAPER-STG-d3dfccbd52-006",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "F",
+      "quantity": 31.0,
+      "price": 953.2139,
+      "cost": 6.6689719907944305,
+      "order_id": "PAPER-STG-d3dfccbd52-007",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "GM",
+      "quantity": -510.0,
+      "price": 963.663,
+      "cost": 341.37772377231016,
+      "order_id": "PAPER-STG-d3dfccbd52-008",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "GOOGL",
+      "quantity": 172.0,
+      "price": 228.5894,
+      "cost": 3.813816231923047,
+      "order_id": "PAPER-STG-d3dfccbd52-009",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "JOBY",
+      "quantity": 1554.0,
+      "price": 26.0454,
+      "cost": 44.28661521097529,
+      "order_id": "PAPER-STG-d3dfccbd52-010",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "JPM",
+      "quantity": -68.0,
+      "price": 159.6509,
+      "cost": 1.1599309646146516,
+      "order_id": "PAPER-STG-d3dfccbd52-011",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "META",
+      "quantity": -37.0,
+      "price": 564.1835,
+      "cost": 1.7747834775404503,
+      "order_id": "PAPER-STG-d3dfccbd52-012",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "MRNA",
+      "quantity": -386.0,
+      "price": 101.1921,
+      "cost": 8.575964898191886,
+      "order_id": "PAPER-STG-d3dfccbd52-013",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "MSFT",
+      "quantity": -4.0,
+      "price": 1441.9647,
+      "cost": 0.8872912274246236,
+      "order_id": "PAPER-STG-d3dfccbd52-014",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "NVDA",
+      "quantity": -26.0,
+      "price": 286.2306,
+      "cost": 0.5919767772365231,
+      "order_id": "PAPER-STG-d3dfccbd52-015",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "OPEN",
+      "quantity": 3621.0,
+      "price": 16.0281,
+      "cost": 81.50063653128849,
+      "order_id": "PAPER-STG-d3dfccbd52-016",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "RKLB",
+      "quantity": -196.0,
+      "price": 79.084,
+      "cost": 16.01395182243069,
+      "order_id": "PAPER-STG-d3dfccbd52-017",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "SBUX",
+      "quantity": -12850.0,
+      "price": 4.7315,
+      "cost": 23.57859706577952,
+      "order_id": "PAPER-STG-d3dfccbd52-018",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "SOFI",
+      "quantity": 11912.0,
+      "price": 41.5264,
+      "cost": 1119.7396880837584,
+      "order_id": "PAPER-STG-d3dfccbd52-019",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "UAL",
+      "quantity": 3969.0,
+      "price": 12.301,
+      "cost": 13.534972251365,
+      "order_id": "PAPER-STG-d3dfccbd52-020",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "UNH",
+      "quantity": 1114.0,
+      "price": 445.6352,
+      "cost": 38.157116465393315,
+      "order_id": "PAPER-STG-d3dfccbd52-021",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "UPST",
+      "quantity": -71859.0,
+      "price": 6.9012,
+      "cost": 790.089295678643,
+      "order_id": "PAPER-STG-d3dfccbd52-022",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    },
+    {
+      "symbol": "XOM",
+      "quantity": 2.0,
+      "price": 1360.5814,
+      "cost": 0.30621476184440444,
+      "order_id": "PAPER-STG-d3dfccbd52-023",
+      "staging_id": "PAPER-STG-d3dfccbd52",
+      "approval_id": "APR-PAPER-forward-2026-12-14"
+    }
+  ],
+  "exceptions": []
+}

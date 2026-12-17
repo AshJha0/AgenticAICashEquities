@@ -1,0 +1,46 @@
+{
+  "label": "paper, synthetic or free daily data, not trading",
+  "book": "forward",
+  "date": "2026-12-14",
+  "status": "OK",
+  "halt": null,
+  "approval_id": "APR-PAPER-forward-2026-12-14",
+  "staging_id": "PAPER-STG-d3dfccbd52",
+  "snapshot": {
+    "date": "2026-12-14",
+    "equity": 9948027.101975009,
+    "cash": 10083479.642975008,
+    "long_mv": 4628191.9748,
+    "short_mv": -4763644.5158,
+    "gross_exposure": 0.9440903602620276,
+    "net_exposure": -0.013616020504518775,
+    "traded_notional": 0.0,
+    "turnover": 0.0,
+    "costs": 0.0,
+    "borrow": 357.03277957539683,
+    "financing": 1008.2828392915292,
+    "mark_pnl": -5166.6039999999175,
+    "dividends": 0.0,
+    "rf": 0.0001,
+    "daily_return": -0.00045368848817106677,
+    "n_positions": 20,
+    "open_orders": 0,
+    "attribution": {
+      "signal": -5166.6039999999175,
+      "drift": 0.0,
+      "financing": 1008.2828392915292,
+      "borrow": -357.03277957539683,
+      "costs": -0.0,
+      "dividends": 0.0
+    },
+    "early_close": false,
+    "halted": false
+  },
+  "reconciliation": {
+    "ok": true,
+    "breaks": [],
+    "drift_tolerance": 0.005
+  },
+  "fills": [],
+  "exceptions": []
+}
