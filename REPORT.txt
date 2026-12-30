@@ -1,8 +1,8 @@
 PAPER REPORT (paper, synthetic or free daily data, not trading)
 book: forward - forward
-forward start: 2026-11-12; sessions 2026-11-12 to 2026-12-28 (31 days elapsed)
-equity: 9973916.08; total return -0.26 %
-Sharpe (excess of rf, annualised): -0.92, 95 % CI [-6.61, 4.76]
+forward start: 2026-11-12; sessions 2026-11-12 to 2026-12-29 (32 days elapsed)
+equity: 9955668.09; total return -0.44 %
+Sharpe (excess of rf, annualised): -1.22, 95 % CI [-6.82, 4.37]
 in-sample Sharpe: 0.63; minimum days to distinguish: 5006
 comparison: in-sample Sharpe lies inside the forward 95 % CI (consistent; not evidence of skill)
 rf: Kenneth R. French data library, daily RF (see data/reference/rf.csv header)
